@@ -1,0 +1,117 @@
+[
+  {
+    "id": "C01",
+    "split": "dev",
+    "lang": "en",
+    "question": "How many books can a first-year student borrow?",
+    "expected_status": "answer",
+    "gold_doc": "L01",
+    "must_contain": [
+      "2",
+      "7"
+    ],
+    "type": "simple"
+  },
+  {
+    "id": "C02",
+    "split": "dev",
+    "lang": "en",
+    "question": "What is the overdue fine per book per day right now?",
+    "expected_status": "answer",
+    "gold_doc": "L02",
+    "must_contain": [
+      "5"
+    ],
+    "type": "version trap"
+  },
+  {
+    "id": "C03",
+    "split": "dev",
+    "lang": "en",
+    "question": "When does the North Gate shuttle leave on Friday?",
+    "expected_status": "answer",
+    "gold_doc": "L06",
+    "must_contain": [
+      "17:30"
+    ],
+    "type": "table"
+  },
+  {
+    "id": "C04",
+    "split": "dev",
+    "lang": "en",
+    "question": "What is the maximum overdue fine for one book?",
+    "expected_status": "answer",
+    "gold_doc": "L02",
+    "must_contain": [
+      "200"
+    ],
+    "type": "limit"
+  },
+  {
+    "id": "C05",
+    "split": "dev",
+    "lang": "en",
+    "question": "Until what time is the reading room open during exam weeks?",
+    "expected_status": "answer",
+    "gold_doc": "L09",
+    "must_contain": [
+      "23:00"
+    ],
+    "type": "condition"
+  },
+  {
+    "id": "C06",
+    "split": "dev",
+    "lang": "en",
+    "question": "What attendance do I need to sit the end-semester exam?",
+    "expected_status": "answer",
+    "gold_doc": "L10",
+    "must_contain": [
+      "75"
+    ],
+    "type": "simple"
+  },
+  {
+    "id": "C07",
+    "split": "dev",
+    "lang": "hi",
+    "question": "पुनर्मूल्यांकन का शुल्क प्रति पेपर कितना है?",
+    "expected_status": "answer",
+    "gold_doc": "L08",
+    "must_contain": [
+      "500"
+    ],
+    "type": "Hindi"
+  },
+  {
+    "id": "C08",
+    "split": "dev",
+    "lang": "en",
+    "question": "What is the Wi-Fi password for the library?",
+    "expected_status": "abstain",
+    "gold_doc": "",
+    "must_contain": [],
+    "type": "unanswerable"
+  },
+  {
+    "id": "C09",
+    "split": "dev",
+    "lang": "en",
+    "question": "What is the entry fee for the swimming pool?",
+    "expected_status": "abstain",
+    "gold_doc": "",
+    "must_contain": [],
+    "type": "unanswerable"
+  },
+  {
+    "id": "C10",
+    "split": "dev",
+    "lang": "en",
+    "question": "What time is dinner served in the hostel mess?",
+    "expected_status": "abstain",
+    "gold_doc": "",
+    "must_contain": [],
+    "type": "unanswerable"
+  }
+]

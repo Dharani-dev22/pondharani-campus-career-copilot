@@ -1,0 +1,176 @@
+[
+  {
+    "id": "SCH01",
+    "name": "Merit Excellence Award",
+    "version": "2026.1",
+    "status": "current",
+    "amount": "INR 30,000 per year",
+    "rules": [
+      {
+        "field": "cgpa",
+        "op": "min",
+        "value": 8.5,
+        "text": "Applicants need a CGPA of at least 8.5."
+      },
+      {
+        "field": "year",
+        "op": "in",
+        "value": [
+          2,
+          3,
+          4
+        ],
+        "text": "Only second, third and fourth year students may apply."
+      }
+    ]
+  },
+  {
+    "id": "SCH02",
+    "name": "Need-Based Tuition Grant",
+    "version": "2026.1",
+    "status": "current",
+    "amount": "INR 40,000 per year",
+    "rules": [
+      {
+        "field": "income",
+        "op": "max",
+        "value": 300000,
+        "text": "Annual family income must not exceed INR 300000."
+      },
+      {
+        "field": "cgpa",
+        "op": "min",
+        "value": 6.5,
+        "text": "A minimum CGPA of 6.5 is required."
+      }
+    ]
+  },
+  {
+    "id": "SCH03",
+    "name": "First-Year Foundation Scholarship",
+    "version": "2026.1",
+    "status": "current",
+    "amount": "INR 15,000 one time",
+    "rules": [
+      {
+        "field": "year",
+        "op": "in",
+        "value": [
+          1
+        ],
+        "text": "This scholarship is open to first year students only."
+      },
+      {
+        "field": "income",
+        "op": "max",
+        "value": 600000,
+        "text": "Annual family income must be INR 600000 or less."
+      }
+    ]
+  },
+  {
+    "id": "SCH04",
+    "name": "Hostel Support Bursary",
+    "version": "2026.1",
+    "status": "current",
+    "amount": "INR 12,000 per year",
+    "rules": [
+      {
+        "field": "residency",
+        "op": "in",
+        "value": [
+          "Hosteller"
+        ],
+        "text": "Only hostellers may apply for the hostel bursary."
+      },
+      {
+        "field": "income",
+        "op": "max",
+        "value": 450000,
+        "text": "The family income limit is INR 450000 per year."
+      }
+    ]
+  },
+  {
+    "id": "SCH05",
+    "name": "Computing Innovators Fellowship",
+    "version": "2026.1",
+    "status": "current",
+    "amount": "INR 25,000 per year",
+    "rules": [
+      {
+        "field": "program",
+        "op": "in",
+        "value": [
+          "B.Tech CSE",
+          "B.Tech IT",
+          "B.Sc. Computer Science"
+        ],
+        "text": "Open to B.Tech CSE, B.Tech IT and B.Sc. Computer Science students."
+      },
+      {
+        "field": "year",
+        "op": "in",
+        "value": [
+          3,
+          4
+        ],
+        "text": "Applicants must be in the third or fourth year."
+      },
+      {
+        "field": "cgpa",
+        "op": "min",
+        "value": 7.5,
+        "text": "A CGPA of 7.5 or higher is required."
+      }
+    ]
+  },
+  {
+    "id": "SCH06",
+    "name": "Day Scholar Travel Grant",
+    "version": "2026.1",
+    "status": "current",
+    "amount": "INR 6,000 per year",
+    "rules": [
+      {
+        "field": "residency",
+        "op": "in",
+        "value": [
+          "Day Scholar"
+        ],
+        "text": "The travel grant is only for day scholars."
+      },
+      {
+        "field": "income",
+        "op": "max",
+        "value": 500000,
+        "text": "Annual family income must not be more than INR 500000."
+      }
+    ]
+  },
+  {
+    "id": "SCH07",
+    "name": "Core Engineering Scholarship",
+    "version": "2026.1",
+    "status": "current",
+    "amount": "INR 20,000 per year",
+    "rules": [
+      {
+        "field": "program",
+        "op": "in",
+        "value": [
+          "B.Tech Mechanical",
+          "B.Tech Civil",
+          "B.Tech Electronics"
+        ],
+        "text": "Reserved for B.Tech Mechanical, Civil and Electronics students."
+      },
+      {
+        "field": "cgpa",
+        "op": "min",
+        "value": 7.0,
+        "text": "Applicants need a CGPA of 7.0 or above."
+      }
+    ]
+  }
+]

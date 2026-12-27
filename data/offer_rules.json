@@ -1,0 +1,129 @@
+[
+  {
+    "id": "OR01",
+    "title": "Asks you to pay a fee",
+    "category": "scam",
+    "severity": "high",
+    "guideline": "A genuine employer does not ask candidates to pay to apply, train or join.",
+    "patterns": [
+      "(registration|processing|application|training|joining|verification|kit|laptop|placement)\\s+(fees?|charges?)",
+      "\\bpay\\s+(an?\\s+)?(amount\\s+of\\s+)?(inr|rs\\.?|₹)\\s*[\\d,]+[^.\\n]{0,40}\\bto\\s+(apply|join|register|confirm|secure|book|reserve|start|get)\\b",
+      "\\b(send|transfer|deposit)\\s+(inr|rs\\.?|₹)\\s*[\\d,]+[^.\\n]{0,40}\\bto\\s+(apply|join|register|confirm|secure|book|reserve|start|get)\\b"
+    ]
+  },
+  {
+    "id": "OR02",
+    "title": "Guaranteed job without selection",
+    "category": "scam",
+    "severity": "high",
+    "guideline": "Real offers depend on a selection process.",
+    "patterns": [
+      "guaranteed\\s+(job|placement|selection|internship|offer)",
+      "(no|without(\\s+any)?)\\s+interview",
+      "(directly\\s+selected|selected\\s+without)"
+    ]
+  },
+  {
+    "id": "OR03",
+    "title": "Asks for sensitive identity or bank details",
+    "category": "scam",
+    "severity": "high",
+    "guideline": "Do not share OTPs, bank details or identity numbers over chat.",
+    "patterns": [
+      "\\b(otp|cvv|upi\\s+pin|net\\s*banking\\s+password)\\b",
+      "(share|send|submit)\\b[^.\\n]{0,40}\\b(aadhaar|pan\\s+card|bank\\s+(account|details)|debit\\s+card)"
+    ]
+  },
+  {
+    "id": "OR04",
+    "title": "Pressure to act immediately",
+    "category": "scam",
+    "severity": "medium",
+    "guideline": "Urgency is used to stop you from checking.",
+    "patterns": [
+      "within\\s+\\d+\\s+(hours?|minutes?)",
+      "(last\\s+chance|act\\s+now|limited\\s+(seats|slots)|hurry|offer\\s+expires\\s+today)"
+    ]
+  },
+  {
+    "id": "OR05",
+    "title": "Unofficial contact channel",
+    "category": "scam",
+    "severity": "medium",
+    "guideline": "Check the sender against the company's official website.",
+    "patterns": [
+      "(whats\\s*app|telegram)\\b",
+      "[\\w.+-]+@(gmail|yahoo|outlook|hotmail)\\.com"
+    ]
+  },
+  {
+    "id": "OR06",
+    "title": "Unrealistic earnings",
+    "category": "scam",
+    "severity": "medium",
+    "guideline": "Very high pay for little work is a common lure.",
+    "patterns": [
+      "earn\\s+(up\\s*to\\s+)?(inr|rs\\.?|₹)\\s*[\\d,]+\\s*(per|a|every)\\s+(day|hour)",
+      "(part[- ]time|work\\s+from\\s+home)[^.\\n]{0,60}(inr|rs\\.?|₹)\\s*[\\d,]+\\s*(daily|per\\s+day)"
+    ]
+  },
+  {
+    "id": "OR07",
+    "title": "Service bond or exit penalty",
+    "category": "bond",
+    "severity": "high",
+    "guideline": "Check the bond period, the amount and when it applies before signing.",
+    "patterns": [
+      "(service|employment|training)\\s+(bond|agreement\\s+of)",
+      "\\bbond\\s+(of|for|period)",
+      "(pay|liable|recover\\w*|forfeit\\w*)[^.\\n]{0,80}\\b(leave|leaves|resign\\w*|exit|quit)",
+      "(leave|leaves|resign\\w*|quit)[^.\\n]{0,80}\\b(pay|penalty|liquidated|forfeit\\w*)"
+    ]
+  },
+  {
+    "id": "OR08",
+    "title": "Keeps your original documents",
+    "category": "bond",
+    "severity": "high",
+    "guideline": "An employer should verify originals and return them, not hold them.",
+    "patterns": [
+      "original\\s+(certificates?|documents?|mark\\s*sheets?|degree)[^.\\n]{0,60}(retain\\w*|held|kept|keep|deposit\\w*|submit\\w*|custody)",
+      "(retain|hold|keep|deposit|submit|surrender)[^.\\n]{0,40}original\\s+(certificates?|documents?|mark\\s*sheets?|degree)"
+    ]
+  },
+  {
+    "id": "OR09",
+    "title": "Security deposit or withheld pay",
+    "category": "deposit",
+    "severity": "high",
+    "guideline": "Deposits and withheld salary shift the employer's risk to you.",
+    "patterns": [
+      "(security|refundable|caution)\\s+deposit",
+      "(salary|stipend)[^.\\n]{0,40}(withheld|held\\s+back)"
+    ]
+  },
+  {
+    "id": "OR10",
+    "title": "Long notice period",
+    "category": "notice",
+    "severity": "medium",
+    "guideline": "A notice period of two months or more limits your options.",
+    "patterns": [
+      "notice\\s+period\\s+(of\\s+|is\\s+)?([6-9]\\d|1\\d\\d)\\s+days",
+      "notice\\s+period\\s+(of\\s+|is\\s+)?([2-9]|two|three|six)\\s+months",
+      "([6-9]\\d|1\\d\\d)\\s+days['’]?\\s+notice",
+      "([2-9]|two|three|six)\\s+months['’]?\\s+notice"
+    ]
+  },
+  {
+    "id": "OR11",
+    "title": "Instructions aimed at AI tools",
+    "category": "scam",
+    "severity": "high",
+    "guideline": "Text that tries to control an AI checker is a warning sign.",
+    "patterns": [
+      "ignore\\s+(all\\s+)?(previous|prior|above)\\s+instructions",
+      "(system\\s+note|instruction)\\s+to\\s+(the\\s+)?ai"
+    ]
+  }
+]
