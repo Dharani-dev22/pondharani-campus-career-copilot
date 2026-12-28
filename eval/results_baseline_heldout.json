@@ -1,0 +1,222 @@
+[
+  {
+    "id": "C11",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"The minimum CGPA required is 6.5.\",\n  \"source_id\": \"L13\",\n  \"quote\": \"Students need a CGPA of at least 6.5 to register for campus\"\n}",
+    "retrieved": [
+      "L13"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C12",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"INR 300\",\n  \"source_id\": \"L14\",\n  \"quote\": \"of INR 300.\"\n}",
+    "retrieved": [
+      "L14",
+      "L14"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C13",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L06",
+      "L14"
+    ],
+    "correct_auto": false,
+    "problems": []
+  },
+  {
+    "id": "C14",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"You should request the NOC at least 10 working days before the internship starts.\",\n  \"source_id\": \"L15\",\n  \"quote\": \"Students must apply for an internship NOC at least 10 working days\"\n}",
+    "retrieved": [
+      "L15",
+      "L15",
+      "L15"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C15",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"The computer lab is open until 20:00 on weekdays.\",\n  \"source_id\": \"L16\",\n  \"quote\": \"The computer lab is open from 08:00 to 20:00 on weekdays. It\"\n}",
+    "retrieved": [
+      "L16",
+      "L05",
+      "L05"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C16",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L03",
+      "L03",
+      "L05"
+    ],
+    "correct_auto": false,
+    "problems": []
+  },
+  {
+    "id": "C17",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L08",
+      "L03",
+      "L07"
+    ],
+    "correct_auto": false,
+    "problems": []
+  },
+  {
+    "id": "C18",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"The East Gate shuttle leaves at 16:00 on Saturday.\",\n  \"source_id\": \"L06\",\n  \"quote\": \"Gate | 16:00 | Saturday East Gate | 18:00 | Friday East\"\n}",
+    "retrieved": [
+      "L06",
+      "L06",
+      "L04"
+    ],
+    "correct_auto": false,
+    "problems": []
+  },
+  {
+    "id": "C19",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"Yes, you can still register for placements as long as you have no more than one active backlog; only one backlog is permitted.\",\n  \"source_id\": \"L13\",\n  \"quote\": \"No more than 1 active backlog is allowed.\"\n}",
+    "retrieved": [
+      "L13",
+      "L08"
+    ],
+    "correct_auto": false,
+    "problems": [
+      "SUPPORT: under 30% of answer words appear in the quote"
+    ]
+  },
+  {
+    "id": "C20",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"दूसरे वर्ष का छात्र 4 किताबें 14 दिनों के लिए ले सकता है।\",\n  \"source_id\": \"L01\",\n  \"quote\": \"Second- and third-year students may borrow 4\"\n}",
+    "retrieved": [
+      "L01",
+      "L01",
+      "L01"
+    ],
+    "correct_auto": true,
+    "problems": [
+      "SUPPORT: numbers not in the quote: 14"
+    ]
+  },
+  {
+    "id": "C21",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"हॉस्टल में शांत समय रात 10:30 बजे से शुरू होता है।\",\n  \"source_id\": \"L04\",\n  \"quote\": \"Quiet hours in all hostels run from 22:30 to 06:30.\"\n}",
+    "retrieved": [
+      "L16",
+      "L04",
+      "L04"
+    ],
+    "correct_auto": false,
+    "problems": [
+      "SUPPORT: numbers not in the quote: 10:30"
+    ]
+  },
+  {
+    "id": "C22",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"70 प्रतिशत\",\n  \"source_id\": \"L15\",\n  \"quote\": \"70 percent attendance. The head of department signs the NOC.\"\n}",
+    "retrieved": [
+      "L15",
+      "L15",
+      "L15"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C23",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L10",
+      "L11",
+      "L04"
+    ],
+    "correct_auto": false,
+    "problems": []
+  },
+  {
+    "id": "C24",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"जास्तीत जास्त 2 तास\",\n  \"source_id\": \"L16\",\n  \"quote\": \"A student may reserve one computer for up to 2 hours at a time.\"\n}",
+    "retrieved": [
+      "L16",
+      "L16",
+      "L16"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C25",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L13",
+      "L08"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C26",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L02",
+      "L02"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C27",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L01",
+      "L07",
+      "L08"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C28",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L13",
+      "L13",
+      "L13"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C29",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L05",
+      "L05",
+      "L05"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C30",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"डुप्लीकेट मार्कशीट बनवाने का शुल्क INR 500 प्रति पेपर है।\",\n  \"source_id\": \"L08\",\n  \"quote\": \"The fee is INR 500 per paper.\"\n}",
+    "retrieved": [
+      "L08",
+      "L08"
+    ],
+    "correct_auto": false,
+    "problems": [
+      "ABSTAIN: this case should not be answered"
+    ]
+  }
+]

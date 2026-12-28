@@ -1,0 +1,222 @@
+[
+  {
+    "id": "C11",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"The minimum CGPA required is 6.5.\",\n  \"source_id\": \"L13\",\n  \"quote\": \"Students need a CGPA of at least 6.5 to register for campus placements.\"\n}",
+    "retrieved": [
+      "L13",
+      "L10",
+      "L04"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C12",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"You have to pay INR 300.\",\n  \"source_id\": \"L14\",\n  \"quote\": \"A lost or damaged student ID card is replaced for a fee of INR 300.\"\n}",
+    "retrieved": [
+      "L14",
+      "L14",
+      "L06"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C13",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"You need to report a lost ID card within 24 hours.\",\n  \"source_id\": \"L14\",\n  \"quote\": \"A lost ID card must be reported to the administration office within 24 hours.\"\n}",
+    "retrieved": [
+      "L14",
+      "L14",
+      "L06"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C14",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"You should apply at least 10 working days before the internship starts.\",\n  \"source_id\": \"L15\",\n  \"quote\": \"Students must apply for an internship NOC at least 10 working days before the internship starts.\"\n}",
+    "retrieved": [
+      "L15",
+      "L15"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C15",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"The computer lab is open until 20:00 on weekdays.\",\n  \"source_id\": \"L16\",\n  \"quote\": \"The computer lab is open from 08:00 to 20:00 on weekdays.\"\n}",
+    "retrieved": [
+      "L16",
+      "L16",
+      "L05"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C16",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"You must report the broken Arduino kit within 2 days.\",\n  \"source_id\": \"L03\",\n  \"quote\": \"Damaged kits must be reported within 2 days.\"\n}",
+    "retrieved": [
+      "L03",
+      "L03",
+      "L05"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C17",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"Your marks need to increase by at least 5 points to get the re‑evaluation fee refunded.\",\n  \"source_id\": \"L08\",\n  \"quote\": \"If the mark increases by 5 or more, the fee is refunded.\"\n}",
+    "retrieved": [
+      "L08",
+      "L08",
+      "L07"
+    ],
+    "correct_auto": true,
+    "problems": [
+      "SUPPORT: under 30% of answer words appear in the quote"
+    ]
+  },
+  {
+    "id": "C18",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"The East Gate shuttle leaves at 15:30 on Saturday.\",\n  \"source_id\": \"L06\",\n  \"quote\": \"East Gate | 15:30 | Saturday\"\n}",
+    "retrieved": [
+      "L06",
+      "L10",
+      "L06"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C19",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"Yes, you can still register for placements as long as you have no more than one active backlog.\",\n  \"source_id\": \"L13\",\n  \"quote\": \"Students need a CGPA of at least 6.5 to register for campus placements. No more than 1 active backlog is allowed.\"\n}",
+    "retrieved": [
+      "L13",
+      "L08",
+      "L04"
+    ],
+    "correct_auto": false,
+    "problems": []
+  },
+  {
+    "id": "C20",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"एक दूसरे वर्ष का छात्र 4 किताबें 14 दिनों के लिए ले सकता है।\",\n  \"source_id\": \"L01\",\n  \"quote\": \"Second- and third-year students may borrow 4 books for 14 days.\"\n}",
+    "retrieved": [
+      "L01",
+      "L02",
+      "L02"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C21",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"शांत समय 22:30 बजे से शुरू होता है।\",\n  \"source_id\": \"L04\",\n  \"quote\": \"Quiet hours in all hostels run from 22:30 to 06:30. Music must be played on headphones during quiet hours.\"\n}",
+    "retrieved": [
+      "L04",
+      "L04",
+      "L16"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C22",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"70 प्रतिशत\",\n  \"source_id\": \"L15\",\n  \"quote\": \"An internship NOC is issued only to students with at least 70 percent attendance.\"\n}",
+    "retrieved": [
+      "L15",
+      "L10",
+      "L15"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C23",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"वैद्यकीय रजेचे प्रमाणपत्र वर्गात परतल्यापासून ७ दिवसांच्या आत सादर करावे.\",\n  \"source_id\": \"L10\",\n  \"quote\": \"Medical leave must be supported by a certificate submitted within 7 days of returning to class.\"\n}",
+    "retrieved": [
+      "L10",
+      "L11",
+      "L15"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C24",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"जास्तीत जास्त 2 तास\",\n  \"source_id\": \"L16\",\n  \"quote\": \"A student may reserve one computer for up to 2 hours at a time.\"\n}",
+    "retrieved": [
+      "L16",
+      "L16",
+      "L03"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C25",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L14",
+      "L08",
+      "L06"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C26",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L02",
+      "L02"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C27",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L14",
+      "L10",
+      "L08"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C28",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L13",
+      "L10",
+      "L13"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C29",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L05",
+      "L05",
+      "L03"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C30",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L08",
+      "L14",
+      "L08"
+    ],
+    "correct_auto": true,
+    "problems": []
+  }
+]

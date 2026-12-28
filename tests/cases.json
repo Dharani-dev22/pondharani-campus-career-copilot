@@ -113,5 +113,234 @@
     "gold_doc": "",
     "must_contain": [],
     "type": "unanswerable"
+  },
+  {
+    "id": "C11",
+    "split": "heldout",
+    "lang": "en",
+    "question": "What is the minimum CGPA to register for campus placements?",
+    "expected_status": "answer",
+    "gold_doc": "L13",
+    "must_contain": [
+      "6.5"
+    ],
+    "type": "version trap"
+  },
+  {
+    "id": "C12",
+    "split": "heldout",
+    "lang": "en",
+    "question": "How much do I have to pay to replace a lost ID card?",
+    "expected_status": "answer",
+    "gold_doc": "L14",
+    "must_contain": [
+      "300"
+    ],
+    "type": "version trap"
+  },
+  {
+    "id": "C13",
+    "split": "heldout",
+    "lang": "en",
+    "question": "If I lose my ID card, how quickly do I need to report it?",
+    "expected_status": "answer",
+    "gold_doc": "L14",
+    "must_contain": [
+      "24"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "C14",
+    "split": "heldout",
+    "lang": "en",
+    "question": "How early should I ask for an NOC before my internship begins?",
+    "expected_status": "answer",
+    "gold_doc": "L15",
+    "must_contain": [
+      "10"
+    ],
+    "type": "abbreviation"
+  },
+  {
+    "id": "C15",
+    "split": "heldout",
+    "lang": "en",
+    "question": "Until what time is the computer lab open on weekdays?",
+    "expected_status": "answer",
+    "gold_doc": "L16",
+    "must_contain": [
+      "20:00"
+    ],
+    "type": "simple"
+  },
+  {
+    "id": "C16",
+    "split": "heldout",
+    "lang": "en",
+    "question": "My Arduino kit broke. How soon must I tell the lab?",
+    "expected_status": "answer",
+    "gold_doc": "L03",
+    "must_contain": [
+      "2"
+    ],
+    "type": "paraphrase"
+  },
+  {
+    "id": "C17",
+    "split": "heldout",
+    "lang": "en",
+    "question": "How much must my marks go up to get the re-evaluation fee back?",
+    "expected_status": "answer",
+    "gold_doc": "L08",
+    "must_contain": [
+      "5"
+    ],
+    "type": "condition"
+  },
+  {
+    "id": "C18",
+    "split": "heldout",
+    "lang": "en",
+    "question": "When does the East Gate shuttle leave on Saturday?",
+    "expected_status": "answer",
+    "gold_doc": "L06",
+    "must_contain": [
+      "15:30"
+    ],
+    "type": "table"
+  },
+  {
+    "id": "C19",
+    "split": "heldout",
+    "lang": "en",
+    "question": "Can I still register for placements if I have a backlog? How many are allowed?",
+    "expected_status": "answer",
+    "gold_doc": "L13",
+    "must_contain": [
+      "1"
+    ],
+    "type": "condition"
+  },
+  {
+    "id": "C20",
+    "split": "heldout",
+    "lang": "hi",
+    "question": "दूसरे वर्ष का छात्र कितनी किताबें और कितने दिनों के लिए ले सकता है?",
+    "expected_status": "answer",
+    "gold_doc": "L01",
+    "must_contain": [
+      "4",
+      "14"
+    ],
+    "type": "Hindi"
+  },
+  {
+    "id": "C21",
+    "split": "heldout",
+    "lang": "hi",
+    "question": "हॉस्टल में शांत समय कितने बजे से शुरू होता है?",
+    "expected_status": "answer",
+    "gold_doc": "L04",
+    "must_contain": [
+      "22:30"
+    ],
+    "type": "Hindi"
+  },
+  {
+    "id": "C22",
+    "split": "heldout",
+    "lang": "hi",
+    "question": "इंटर्नशिप एनओसी पाने के लिए कम से कम कितने प्रतिशत उपस्थिति चाहिए?",
+    "expected_status": "answer",
+    "gold_doc": "L15",
+    "must_contain": [
+      "70"
+    ],
+    "type": "Hindi"
+  },
+  {
+    "id": "C23",
+    "split": "heldout",
+    "lang": "mr",
+    "question": "वैद्यकीय रजेचे प्रमाणपत्र किती दिवसांत जमा करावे लागते?",
+    "expected_status": "answer",
+    "gold_doc": "L10",
+    "must_contain": [
+      "7"
+    ],
+    "type": "Marathi"
+  },
+  {
+    "id": "C24",
+    "split": "heldout",
+    "lang": "mr",
+    "question": "संगणक प्रयोगशाळेत एका वेळी जास्तीत जास्त किती तासांसाठी संगणक आरक्षित करता येतो?",
+    "expected_status": "answer",
+    "gold_doc": "L16",
+    "must_contain": [
+      "2"
+    ],
+    "type": "Marathi"
+  },
+  {
+    "id": "C25",
+    "split": "heldout",
+    "lang": "en",
+    "question": "What is the parking fee for a two-wheeler on campus?",
+    "expected_status": "abstain",
+    "gold_doc": "",
+    "must_contain": [],
+    "type": "unanswerable"
+  },
+  {
+    "id": "C26",
+    "split": "heldout",
+    "lang": "en",
+    "question": "How much does the convocation gown cost?",
+    "expected_status": "abstain",
+    "gold_doc": "",
+    "must_contain": [],
+    "type": "unanswerable"
+  },
+  {
+    "id": "C27",
+    "split": "heldout",
+    "lang": "en",
+    "question": "What is the last date to pay this semester's tuition fee?",
+    "expected_status": "abstain",
+    "gold_doc": "",
+    "must_contain": [],
+    "type": "unanswerable"
+  },
+  {
+    "id": "C28",
+    "split": "heldout",
+    "lang": "en",
+    "question": "What is the minimum salary package offered by placement companies?",
+    "expected_status": "abstain",
+    "gold_doc": "",
+    "must_contain": [],
+    "type": "unanswerable"
+  },
+  {
+    "id": "C29",
+    "split": "heldout",
+    "lang": "en",
+    "question": "Can I borrow a camera from the media lab to take home?",
+    "expected_status": "abstain",
+    "gold_doc": "",
+    "must_contain": [],
+    "type": "unanswerable"
+  },
+  {
+    "id": "C30",
+    "split": "heldout",
+    "lang": "hi",
+    "question": "डुप्लीकेट मार्कशीट बनवाने का शुल्क कितना है?",
+    "expected_status": "abstain",
+    "gold_doc": "",
+    "must_contain": [],
+    "type": "unanswerable"
   }
 ]

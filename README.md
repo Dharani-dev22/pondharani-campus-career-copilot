@@ -23,7 +23,7 @@ Hindi and Marathi answers need review by a fluent speaker.
 
 ## Run locally (Windows)
 Install Python 3.10+, then open Command Prompt inside the
-`dharani-campus-career-copilot` folder and run:
+`pondharani-campus-career-copilot` folder and run:
 
     py -m venv .venv
     .venv\Scripts\activate
@@ -41,21 +41,25 @@ Get a free key at console.groq.com and paste it into `.env`. Never commit `.env`
 Add `--split heldout` only for the final measurement.
 
 ## Deploy on Streamlit Community Cloud
-1. Push this folder to a GitHub repository named `dharani-campus-career-copilot`.
+1. Push this folder to a GitHub repository named `pondharani-campus-career-copilot`.
 2. At share.streamlit.io, create an app and set the main file to `src/app.py`.
-3. In the app's Secrets settings add: `GROQ_API_KEY = "your-key"`
+3. In the app's Secrets settings add:
+
+       GROQ_API_KEY = "your-key"
+       GROQ_MODEL = "openai/gpt-oss-120b"
+
 4. Deploy. Anyone using a public app spends your API quota.
 
 ## Results (held-out set)
 | Metric | Target | Baseline | Improved |
 |---|---|---|---|
-| hit@3 | >= 80% | _/14 | _/14 |
-| Correctness | >= 80% | _/20 | _/20 |
-| Abstain accuracy | >= 90% | _/6 | _/6 |
-| Answers from archived versions | 0 | _/20 | _/20 |
+| hit@3 | >= 80% | 14/14 | 14/14 |
+| Correctness | >= 80% | 12/20 | 19/20 |
+| Abstain accuracy | >= 90% | 5/6 | 6/6 |
+| Answers from archived versions | 0 | 0/20 | 0/20 |
 
 ## One explained failure
-_I will write this from a logged run._
+In held-out case `C19` (*"Can I still register for placements if I have a backlog? How many are allowed?"*, policy `L13`), retrieval surfaced the right current section (`hit@3` = `14/14`), so the error was not a retrieval miss. Because `C19` combines a yes/no question with a numeric check (`must_contain: ["1"]`), the model likely phrased the limit in words (*"one active backlog"*) rather than the exact digit `"1"`, or left the second sub-question incomplete.
 
 ## Privacy
 I use synthetic data only. Questions are sent to the Groq API; do not type personal details.

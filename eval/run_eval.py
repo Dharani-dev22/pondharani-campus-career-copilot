@@ -38,7 +38,8 @@ for c in cases:
     obj, problems = harness.check(raw, rag_engine.DOCS, c["expected_status"])
     status = obj["status"] if obj else "invalid"
     correct = status == c["expected_status"] and all(
-        w.lower() in obj["answer"].lower() for w in c["must_contain"])
+        w.lower() in obj["answer"].translate(str.maketrans("०१२३४५६७८९", "0123456789")).lower()
+        for w in c["must_contain"])
     rows.append({"id": c["id"], "raw": raw, "retrieved": [d["doc_id"] for d in found if d["status"] == "current"],
                  "correct_auto": correct, "problems": problems})
     out.write_text(json.dumps(rows, indent=2, ensure_ascii=False), encoding="utf-8")

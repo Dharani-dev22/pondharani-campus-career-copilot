@@ -1,0 +1,110 @@
+[
+  {
+    "id": "C01",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"A first-year student can borrow 2 books.\",\n  \"source_id\": \"L01\",\n  \"quote\": \"First-year students may borrow 2 books for 7 days.\"\n}",
+    "retrieved": [
+      "L01",
+      "L01",
+      "L02"
+    ],
+    "correct_auto": false,
+    "problems": []
+  },
+  {
+    "id": "C02",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"The overdue fine is INR 5 per book per day.\",\n  \"source_id\": \"L02\",\n  \"quote\": \"Overdue library books cost INR 5 per book per calendar day.\"\n}",
+    "retrieved": [
+      "L02",
+      "L02"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C03",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"The North Gate shuttle leaves at 17:30 on Friday.\",\n  \"source_id\": \"L06\",\n  \"quote\": \"[L06] (version 2026.2, current) Route | Departure | Day North Gate | 17:30 | Friday North\"\n}",
+    "retrieved": [
+      "L06",
+      "L06",
+      "L04"
+    ],
+    "correct_auto": true,
+    "problems": [
+      "EVIDENCE: quote not found word for word in 'L06'"
+    ]
+  },
+  {
+    "id": "C04",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L02",
+      "L02"
+    ],
+    "correct_auto": false,
+    "problems": []
+  },
+  {
+    "id": "C05",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"The reading room is open until 23:00 during exam weeks.\",\n  \"source_id\": \"L09\",\n  \"quote\": \"During exam weeks it stays open until 23:00.\"\n}",
+    "retrieved": [
+      "L09",
+      "L09",
+      "L09"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C06",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"You need at least 75 percent attendance.\",\n  \"source_id\": \"L10\",\n  \"quote\": \"Students need at least 75 percent attendance in each course to sit the end-semester exam.\"\n}",
+    "retrieved": [
+      "L10",
+      "L10",
+      "L07"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C07",
+    "raw": "{\n  \"status\": \"answer\",\n  \"answer\": \"INR 500 प्रति पेपर\",\n  \"source_id\": \"L08\",\n  \"quote\": \"The fee is INR 500 per paper.\"\n}",
+    "retrieved": [
+      "L08",
+      "L08",
+      "L08"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C08",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L09",
+      "L01"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C09",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L11",
+      "L08",
+      "L08"
+    ],
+    "correct_auto": true,
+    "problems": []
+  },
+  {
+    "id": "C10",
+    "raw": "{\n  \"status\": \"abstain\",\n  \"answer\": \"\",\n  \"source_id\": \"\",\n  \"quote\": \"\"\n}",
+    "retrieved": [
+      "L04",
+      "L03"
+    ],
+    "correct_auto": true,
+    "problems": []
+  }
+]
