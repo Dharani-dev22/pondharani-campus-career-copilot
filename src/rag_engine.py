@@ -75,12 +75,15 @@ def llm(prompt):
     if not has_key():
         raise RuntimeError("GROQ_API_KEY is not set. Add it to your .env file.")
     for attempt in range(3):
-        response = requests.post(
-            "https://api.groq.com/openai/v1/chat/completions",
-            headers={"Authorization": f"Bearer {os.environ['GROQ_API_KEY']}"},
-            json={"model": model_name(), "temperature": 0,
-                  "messages": [{"role": "user", "content": prompt}]},
-            timeout=60)
+        try:
+            response = requests.post(
+                "https://api.groq.com/openai/v1/chat/completions",
+                headers={"Authorization": f"Bearer {os.environ['GROQ_API_KEY']}"},
+                json={"model": model_name(), "temperature": 0,
+                      "messages": [{"role": "user", "content": prompt}]},
+                timeout=60)
+        except requests.RequestException:
+            raise RuntimeError("Could not reach Groq. Check your internet connection.") from None
         if response.status_code != 429:
             break
         wait = float(response.headers.get("retry-after", 10))

@@ -139,7 +139,7 @@ def load_sample(sample, result_key):
         st.session_state[key] = value
     st.session_state.pop(result_key, None)
     if sample == "prep":
-        for key in ("scores", "saved", "agent_input"):
+        for key in ("scores", "saved", "agent_input", "answer_1", "answer_2", "answer_3"):
             st.session_state.pop(key, None)
     st.toast("Sample loaded. Open its tab and run it.")
 
@@ -316,7 +316,7 @@ def prep_tab():
             sent = st.form_submit_button("Run agent", type="primary", width="stretch")
         st.caption("Use made-up resumes only.")
         if sent:
-            for key in ("agent", "scores", "saved"):
+            for key in ("agent", "scores", "saved", "answer_1", "answer_2", "answer_3"):
                 st.session_state.pop(key, None)
             if not resume.strip() or not jd.strip():
                 st.warning("Add both a resume and a job description.")
@@ -350,9 +350,10 @@ def prep_tab():
         for number, question in enumerate(agent["questions"], 1):
             card(f"Question {number}", f'<div class="big">{esc(question)}</div>')
         scores = st.session_state.setdefault("scores", {})
+        number = st.selectbox("Question to answer", [1, 2, 3], key="question_number")
         with st.form("answer_form"):
-            number = st.selectbox("Question to answer", [1, 2, 3])
-            answer = st.text_area("Your answer", height=110, max_chars=3000)
+            answer = st.text_area(f"Your answer to question {number}", height=110, max_chars=3000,
+                                  key=f"answer_{number}")
             scoring = st.form_submit_button("Score my answer", disabled=not rag_engine.has_key())
         if not rag_engine.has_key():
             st.caption("Scoring needs a Groq API key.")

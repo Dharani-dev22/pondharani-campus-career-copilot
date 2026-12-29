@@ -22,7 +22,8 @@ are extensions for students preparing for placements.
 | 4 | PlacementPrep: agent trace, questions, rubric scoring, confirm before export | only for scoring; without a key it uses a fixed plan and template questions |
  
 Known limits I am aware of: red-flag and skill matching are keyword based and English only.
-Hindi and Marathi answers need review by a fluent speaker.
+Hindi and Marathi answers need review by a fluent speaker. Interview scores and feedback
+come from the model and can be inconsistent or wrong.
  
 ## Run locally (Windows)
 Install Python 3.10+, then open Command Prompt inside the
@@ -44,6 +45,11 @@ The first command needs no key.
     py eval/run_eval.py --arm baseline
     py eval/run_eval.py --arm improved
 Add `--split heldout` only for the final measurement.
+ 
+To score saved replies again without new API calls:
+ 
+    py eval/run_eval.py --arm baseline --split heldout --rescore
+    py eval/run_eval.py --arm improved --split heldout --rescore
  
 ## Deploy on Streamlit Community Cloud
 1. Push this folder to a GitHub repository named `pondharani-campus-career-copilot`.
@@ -70,6 +76,10 @@ Correctness is the automatic score from `eval/run_eval.py`, which checks the sta
 looks for expected text. It is taken before the harness withholds any reply. Raw replies
 are in `eval/results_baseline_heldout.json` and `eval/results_improved_heldout.json`.
  
+After the run, I fixed the scorer to read number words and match whole numbers. Re-scoring
+the same saved replies gives Baseline 13/20 and Improved 20/20. The table shows the
+original frozen scores.
+ 
 ## One explained failure
 **Case `C19`** (policy `L13`): "Can I still register for placements if I have a backlog?
 How many are allowed?"
@@ -80,11 +90,12 @@ How many are allowed?"
 - **Why it was scored wrong:** the case expects `must_contain: ["1"]`, but the model wrote
   the number as the word "one". The check compares text, so it rejected a reply that
   agrees with the policy. This is a fault in the scorer, not in retrieval or the answer.
-- **Fix for a future test set:** accept number words as well as digits. I have not changed
-  the check or re-scored these results, so that the frozen evaluation stays as it was run.
+- **Fix:** the scorer now reads number words from zero to twelve and matches whole
+  numbers only. `C19` passes when the saved replies are scored again.
  
 A related limit: the harness `SUPPORT` word-overlap check flagged the correct reply to
 `C17`, so the app would have withheld it.
  
 ## Privacy
 I use synthetic data only. Questions are sent to the Groq API; do not type personal details.
+ 
